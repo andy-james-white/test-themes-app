@@ -1,0 +1,16 @@
+{
+  "name": "{{ theme }}",
+  "version": "0.1.0",
+  "_note": "Semantics in this file override config('themes.semantics_defaults').",
+  "semantics": {
+    "primary":     { "scale": "brand",  "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "action":      { "scale": "blue",   "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "info":        { "scale": "purple", "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "success":     { "scale": "green",  "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "warning":     { "scale": "amber",  "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "destructive": { "scale": "red",    "steps": { "solid": 600, "hover": 700, "soft_bg": 100, "text": 900, "border": 200 } },
+    "neutral":     { "scale": "neutral","steps": { "text": 900, "muted_text": 700, "surface": 50, "subsurface": 100, "border": 200 } },
+    "background":  { "scale": "neutral","steps": { "page": 50, "card": 100 } },
+    "foreground":  { "scale": "neutral","steps": { "primary_text": 900, "secondary_text": 700 } }
+  }
+}

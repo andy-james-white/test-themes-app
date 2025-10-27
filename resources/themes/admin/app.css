@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { background-color: #1e293b; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center px-3 py-2 text-sm font-medium rounded-md; }
+  .btn-primary { @apply btn bg-primary-600 text-white hover:bg-primary-700 disabled:opacity-50; }
+}

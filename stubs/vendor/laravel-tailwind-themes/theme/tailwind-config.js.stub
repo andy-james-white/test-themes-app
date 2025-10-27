@@ -1,0 +1,19 @@
+const path = require('node:path');
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  presets: [require('../tailwind-preset.js')],
+  content: [
+    path.resolve(__dirname, '../../views/**/*.php'),
+    path.resolve(__dirname, '../../js/**/*.{js,ts,jsx,tsx,vue}'),
+    path.resolve(__dirname, '../../../app/View/**/*.php'),
+    path.resolve(__dirname, '../../../app/Livewire/**/*.php'),
+    path.resolve(__dirname, '../../../storage/framework/views/*.php'),
+  ],
+  theme: {
+    extend: {
+      // any per-theme extensions go here
+    }
+  },
+  plugins: [],
+};
